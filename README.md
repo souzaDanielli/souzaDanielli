@@ -2,7 +2,7 @@
 
 ### 💻 Sobre mim
 - 😄 Apaixonada por tecnologia e desenvolvimento de software.
-- 🌱 Atualmente aprendendo: Java e Node.js
+- 🌱 Atualmente aprendendo: React
 - 📫 Como me encontrar: https://www.linkedin.com/in/danielli-silva-25b95932b/ | daniellisz.silva@gmail.com
 
 ### 🛠️ Tecnologias e Ferramentas
