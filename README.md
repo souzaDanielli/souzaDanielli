@@ -6,9 +6,9 @@ Estudante de Big Data no Agronegócio na FATEC, focada em **Qualidade de Softwar
 ---
 
 ### 🌱 O que estou estudando
-- 📚 Trilha **Junior QA / Software Tester – Microsoft** 
-- 🧪 Automação de testes de interface web (**UI/E2E**) e testes de API
-- 🎓 Tecnólogo em **Big Data no Agronegócio** – FATEC Shunji Nishimura
+- Trilha **Junior QA / Software Tester – Microsoft** 
+- Automação de testes de interface web (**UI/E2E**) e testes de API
+- Tecnólogo em **Big Data no Agronegócio** – FATEC Shunji Nishimura
 
 ---
 
