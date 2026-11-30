@@ -47,7 +47,7 @@ Experiência em testes e automação, apoiada por uma base em desenvolvimento fu
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=souzaDanielli&repo=serverest-api-contract-qa&theme=tokyonight&hide_border=true" alt="ServeRest – Testes de API REST e Contratos JSON" />
   </a>
   <a href="https://github.com/souzaDanielli/qa-portfolio-mindbridge">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=souzaDanielli&repo=qa-portfolio-mindbridge&theme=tokyonight&hide_border=true" alt="MindBridge – Portfólio de Testes" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=souzaDanielli&repo=qa-portfolio-mindbridge&theme=tokyonight&hide_border=true&v=2" alt="MindBridge – Portfólio de Testes" />
   </a>
   <a href="https://github.com/souzaDanielli/ASAC">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=souzaDanielli&repo=ASAC&theme=tokyonight&hide_border=true" alt="ASAC – Testes de API com pytest" />
