@@ -2,12 +2,12 @@
 
 ### 🎯 QA Tester Júnior
 Concluinte do curso de **Big Data no Agronegócio** na FATEC, em transição para **Qualidade de Software (QA)**.  
-Experiência prática em testes funcionais, exploratórios, cenários **BDD (Given-When-Then)**, registro de defeitos no Jira e automação de testes de **API** e **E2E**, apoiada por uma base em desenvolvimento full stack.
+Experiência em testes e automação, apoiada por uma base em desenvolvimento full stack.
 
 ---
 
 ### 🌱 O que estou estudando
-- Automação de testes **E2E** e de **API** com **Playwright**, **C#/.NET** e **xUnit** (Page Object Model, contratos JSON e CI no GitHub Actions)
+- Automação de testes **E2E** e de **API** com **Playwright**, **C#/.NET** e **xUnit**
 - Trilha **Junior QA / Software Tester – Microsoft** *(em andamento)*
 
 ---
@@ -38,7 +38,7 @@ Experiência prática em testes funcionais, exploratórios, cenários **BDD (Giv
 
 ---
 
-### 🧪 Projetos de QA em Destaque
+### Projetos de QA em Destaque
 <div align="center">
   <a href="https://github.com/souzaDanielli/toolshop-e2e-playwright-qa">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=souzaDanielli&repo=toolshop-e2e-playwright-qa&theme=tokyonight&hide_border=true" alt="Toolshop – Automação E2E e Regressão" />
@@ -56,13 +56,13 @@ Experiência prática em testes funcionais, exploratórios, cenários **BDD (Giv
 
 ---
 
-### 📫 Como me encontrar
+### Como me encontrar
 - 💼 **LinkedIn:** [linkedin.com/in/daniellisilvadev](https://www.linkedin.com/in/daniellisilvadev/)
 - ✉️ **E-mail:** [daniellisz.silva@gmail.com](mailto:daniellisz.silva@gmail.com)
 
 ---
 
-### 📊 Estatísticas do GitHub
+### Estatísticas do GitHub
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=souzaDanielli&theme=tokyonight&hide_border=true" alt="Sequência de Contribuições no GitHub" />
 </div>
